@@ -1,17 +1,36 @@
-# tapaie_mobile
+# 💳 TaPaie — Votre compagnon en finance numérique
 
-A new Flutter project.
+**TaPaie** est une application mobile de gestion de finance personnelle et de transfert d'argent. Elle offre une expérience bancaire moderne, sécurisée et intuitive permettant aux utilisateurs de gérer leur argent, d'envoyer des fonds instantanément et de suivre leurs activités en temps réel.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Fonctionnalités principales
 
-A few resources to get you started if this is your first Flutter project:
+- 🔐 **Authentification sécurisée** : Connexion par Email/Mot de passe, Google et Apple (Firebase Auth).
+- 🚀 **Onboarding fluide** : Présentation des services en 3 étapes.
+- 📊 **Tableau de bord intelligent** : Solde total en temps réel, actions rapides (Envoyer, Demande, Recharger, Scan), contacts récents et historique des transactions.
+- 💸 **Transfert d'argent instantané** : Sélection du destinataire, pavé numérique personnalisé, calcul automatique des frais et confirmation avec nouveau solde.
+- 🔔 **Suivi en temps réel** : Synchronisation des données via Firebase Firestore.
+- 🛡️ **Sécurité backend** : Logique métier financière et transactions atomiques gérées par Laravel.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Stack technique
+
+| Couche | Technologie | Rôle |
+| :--- | :--- | :--- |
+| **Mobile** | Flutter & Dart | Interface utilisateur cross-platform (Android / iOS) |
+| **Backend API** | Laravel (PHP) | Logique métier, gestion des soldes, transferts, frais |
+| **Base de données & Auth** | Firebase (Auth, Firestore, FCM) | Authentification, synchronisation temps réel, notifications |
+| **Outils** | VS Code, Git, Postman | Développement et tests |
+
+---
+
+## 🏗️ Architecture
+
+```text
+[ Application Flutter ]
+       │                     │
+       │ REST API (Sanctum)  │ Temps réel / Auth
+       ▼                     ▼
+[ Backend Laravel ] ──► [ Firebase Firestore & Auth ]
